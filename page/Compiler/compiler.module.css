@@ -1,0 +1,151 @@
+.compiler {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.file {
+  border: 1px solid var(--psl-hairline);
+  border-radius: 28px 28px 0 0;
+  overflow: hidden;
+  background: var(--psl-ground);
+}
+
+.fileName {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--psl-hairline);
+  background: var(--psl-wash);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.code {
+  margin: 0;
+  padding: 16px 12px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.7;
+  tab-size: 2;
+}
+
+.line,
+.resolvedLine {
+  white-space: pre;
+  min-height: 20px;
+}
+
+.resolvedLine {
+  animation: settle 600ms ease-out;
+}
+
+@keyframes settle {
+  from { background: var(--psl-hairline); }
+  to { background: transparent; }
+}
+
+.slot,
+.slotNext {
+  background: var(--psl-accent);
+  color: var(--psl-slot-ink);
+  padding: 0 4px;
+  border-radius: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.slotNext {
+  box-shadow: 0 2px 0 0 var(--psl-muted);
+}
+
+.shell {
+  border: 1px solid var(--psl-ink);
+  border-top: none;
+  border-radius: 0 0 28px 28px;
+  background: var(--psl-ink);
+  color: var(--psl-ground);
+  padding: 12px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dollar {
+  color: var(--psl-on-ink-muted);
+}
+
+.run,
+.reset {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: var(--tracking-body);
+  padding: 4px 10px;
+  margin-left: 4px;
+  cursor: pointer;
+  border: 1px solid var(--psl-on-ink);
+  border-radius: 980px;
+  background: var(--psl-on-ink);
+  color: var(--psl-ink);
+}
+
+.reset {
+  background: transparent;
+  color: var(--psl-on-ink);
+}
+
+.run:hover,
+.reset:hover {
+  background: var(--psl-on-ink-muted);
+  border-color: var(--psl-on-ink-muted);
+  color: var(--psl-ink);
+}
+
+.run:focus-visible,
+.reset:focus-visible {
+  outline: 2px solid var(--psl-ground);
+  outline-offset: 2px;
+}
+
+.log {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--psl-on-ink-hairline);
+  color: var(--psl-on-ink-muted);
+  overflow-x: auto;
+}
+
+.logLine {
+  white-space: pre-wrap;
+}
+
+.caption {
+  margin: 10px 0 0 0;
+  font-size: 13px;
+  color: var(--psl-muted);
+}
+
+@media (max-width: 600px) {
+  .file {
+    border-radius: 22px 22px 0 0;
+  }
+
+  .shell {
+    border-radius: 0 0 22px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resolvedLine {
+    animation: none;
+  }
+}

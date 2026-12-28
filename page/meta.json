@@ -1,0 +1,18 @@
+{
+  "name": "PSL - Prompt Script Language",
+  "seo": {
+    "blurb": "AI instructions, embedded in any language",
+    "title": "psl — Prompt Script Language, an AI-native scripting language",
+    "description": "PSL (Prompt Script Language) embeds AI instructions inside files written in other languages. Wrap an instruction in delimiters and the psl compiler fills that slot with code, in place — or psl run resolves it live while the program runs.",
+    "category": "DeveloperApplication",
+    "os": "CLI",
+    "keywords": "prompt script language, psl, AI native language, prompt engineering, code generation, compiler, runtime slots, psl run, web search, go binary"
+  },
+  "repositories": [
+    {
+      "github": "https://github.com/lhypds/psl",
+      "online": "",
+      "download": "https://github.com/lhypds/psl/releases"
+    }
+  ]
+}

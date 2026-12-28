@@ -1,0 +1,156 @@
+.install {
+  max-width: 42em;
+}
+
+.body {
+  margin: 0 0 18px 0;
+  font-size: 14px;
+  color: var(--psl-muted);
+}
+
+/* Platform tabs — the guessed one is on when the page loads. */
+.tabs {
+  display: flex;
+  gap: 0;
+}
+
+.tab,
+.tabOn {
+  padding: 8px 14px;
+  border: 1px solid var(--psl-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: var(--tracking-body);
+  cursor: pointer;
+}
+
+.tab + .tab,
+.tab + .tabOn,
+.tabOn + .tab {
+  border-left-width: 0;
+}
+
+/* The tabs sit joined, so the row reads as one pill: round only its ends. */
+.tab:first-child,
+.tabOn:first-child {
+  border-radius: 980px 0 0 980px;
+}
+
+.tab:last-child,
+.tabOn:last-child {
+  border-radius: 0 980px 980px 0;
+}
+
+.tab:only-child,
+.tabOn:only-child {
+  border-radius: 980px;
+}
+
+.tab {
+  background: var(--psl-ground);
+  color: var(--psl-muted);
+}
+
+.tab:hover {
+  background: var(--psl-wash);
+  color: var(--psl-ink);
+}
+
+.tabOn {
+  background: var(--psl-ink);
+  color: var(--psl-ground);
+}
+
+.tab:focus-visible,
+.tabOn:focus-visible {
+  outline: 2px solid var(--psl-ink);
+  outline-offset: 2px;
+}
+
+/* Commands */
+.commands {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.shell {
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--psl-accent);
+  color: var(--psl-slot-ink);
+  display: inline-block;
+  padding: 0 8px;
+  border-radius: 980px;
+  margin-bottom: 6px;
+  /* keep cmd.exe and --flags off Fira Code's ligatures */
+  font-variant-ligatures: none;
+}
+
+.line {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--psl-ink);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--psl-ink);
+}
+
+.command {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 12px;
+  background: var(--psl-ink);
+  color: var(--psl-ground);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-ligatures: none;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.copy {
+  flex: none;
+  padding: 0 14px;
+  border: 0;
+  border-left: 1px solid var(--psl-ground);
+  background: var(--psl-ground);
+  color: var(--psl-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.copy:hover {
+  background: var(--psl-wash);
+  color: var(--psl-ink);
+}
+
+.copy:focus-visible {
+  outline: 2px solid var(--psl-ink);
+  outline-offset: -4px;
+}
+
+.note {
+  margin: 12px 0 0 0;
+  font-size: 13px;
+  color: var(--psl-muted);
+}
+
+.update {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--psl-hairline);
+}
+
+@media (max-width: 600px) {
+  .tabs {
+    flex-wrap: wrap;
+  }
+}
