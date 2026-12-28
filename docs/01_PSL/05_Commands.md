@@ -1,5 +1,5 @@
 Commands
---------
+========
 
 Editing the Configuration
 
@@ -26,7 +26,7 @@ TOTAL                15  16313    2277  18590
 psl: /Users/you/.psl/psl.log (2026-08-10 to 2026-08-13)
 ```
 
-The table goes to stdout and everything else to stderr, so it pipes into `column`, `awk` or a spreadsheet as it stands. An `ERRORS` column appears alongside `REQUESTS` once some request has failed — a failed request spends nothing, so it counts as a request without moving the tokens. The totals cover the whole log, which is never rotated: to count a shorter period, or to group by anything other than the model, read the log with `jq` — see [Logging](01_Logging.md).
+The table goes to stdout and everything else to stderr, so it pipes into `column`, `awk` or a spreadsheet as it stands. An `ERRORS` column appears alongside `REQUESTS` once some request has failed — a failed request spends nothing, so it counts as a request without moving the tokens. The totals cover the whole log, which is never rotated: to count a shorter period, or to group by anything other than the model, read the log with `jq` — see [Logging](#PSL:Logging).
 
 Updating
 
@@ -38,4 +38,4 @@ psl update
 
 It downloads the release built for your platform, checks it against the release's `SHA256SUMS` — a release it cannot verify is never installed — and swaps it in for the running executable. The old binary is only replaced once the new one is on disk and verified, so a failed update leaves the working psl in place. If psl lives somewhere that needs root, run `sudo psl update`.
 
-`psl config`, `psl usage` and `psl update` are the three arguments that are not file names — `config` edits your configuration, `usage` reports what has been spent, and `update` upgrades psl itself; see [Install](00_Insttallation.md). A file genuinely called `update` still compiles as `psl ./update`.
+`psl config`, `psl usage` and `psl update` are the three arguments that are not file names — `config` edits your configuration, `usage` reports what has been spent, and `update` upgrades psl itself; see [Install](#PSL:Installation). A file genuinely called `update` still compiles as `psl ./update`.

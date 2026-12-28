@@ -1,5 +1,5 @@
 ~/.psl/psl.log
---------------
+==============
 
 Every AI request is recorded in `~/.psl/psl.log`, in your home directory — one log for everything psl compiles, wherever you run it from. One request is one JSON object on one line — prompts and responses span many lines, so a line-per-request keeps the file appendable and greppable:
 

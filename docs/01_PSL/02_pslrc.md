@@ -1,5 +1,5 @@
 .pslrc
-------
+======
 
 Specify API keys and models. The compiler looks for `.pslrc` in the current directory, then in your home directory.
 
@@ -159,7 +159,7 @@ leaves the endpoint's own message above its own.
 
 A searched slot costs the searches as well as the slot: `psl usage` counts what the model spent, and
 the search model bills its own requests separately. The queries, the answers and the pages they came
-from are all in the log — see [Logging](01_Logging.md). A search that fails does not fail the
+from are all in the log — see [Logging](#PSL:Logging). A search that fails does not fail the
 compile; the model is told it failed and resolves the slot without it.
 
 Every endpoint is spoken to identically — `POST <base_url>/v1/chat/completions` with the key as a bearer token, the OpenAI chat completions protocol. Anthropic serves it too, at its own base URL, so a model is configured by URL, key, and id alone; anything else that speaks it works the same way, a local server included.

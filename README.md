@@ -27,7 +27,7 @@ Windows, in cmd.exe:
 powershell -NoProfile -Command "irm https://raw.githubusercontent.com/lhypds/psl/main/get.ps1 | iex"
 ```
 
-Setup `.pslrc`. See [.pslrc](docs/02_pslrc.md) for details.  
+Setup `.pslrc`. See [.pslrc](docs/01_PSL/02_pslrc.md) for details.  
 
 
 Syntax
@@ -52,7 +52,7 @@ Whitespace inside the delimiters is optional, so both of these are the same slot
 ::zed is running::
 ```
 
-A slot may span several lines. Since PSL lives inside files written in other languages, the delimiters are only recognised where they cannot be that language's own syntax — see [Languages](docs/04_Languages.md) for what each one is taught to avoid. Two rules hold everywhere:
+A slot may span several lines. Since PSL lives inside files written in other languages, the delimiters are only recognised where they cannot be that language's own syntax — see [Languages](docs/01_PSL/04_Languages.md) for what each one is taught to avoid. Two rules hold everywhere:
 
 - the opening `::` must not be glued to an identifier on its left;
 - the closing `::` must not be glued to an identifier on its right.
@@ -236,12 +236,14 @@ Any other extension compiles under the generic rules, with a warning saying so.
 Documentation
 -------------
 
-- [Installation](docs/00_Insttallation.md) — installing and updating psl
-- [Logging](docs/01_Logging.md) — every AI request recorded in `~/.psl/psl.log`
-- [.pslrc](docs/02_pslrc.md) — API keys and models, and what psl does without a `.pslrc`
-- [Development](docs/03_Development.md) — building, testing and releasing psl
-- [Languages](docs/04_Languages.md) — what each language avoids, and how to add one
-- [Commands](docs/05_Commands.md) — editing configuration, checking usage and updating psl
+Read them at [gcc3.com/psl/docs](https://gcc3.com/psl/docs).  
+
+- [Installation](docs/01_PSL/00_Installation.md) — installing and updating psl
+- [Logging](docs/01_PSL/01_Logging.md) — every AI request recorded in `~/.psl/psl.log`
+- [.pslrc](docs/01_PSL/02_pslrc.md) — API keys and models, and what psl does without a `.pslrc`
+- [Development](docs/01_PSL/03_Development.md) — building, testing and releasing psl
+- [Languages](docs/01_PSL/04_Languages.md) — what each language avoids, and how to add one
+- [Commands](docs/01_PSL/05_Commands.md) — editing configuration, checking usage and updating psl
 
 
 License
