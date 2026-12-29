@@ -235,7 +235,7 @@
   font-variant-ligatures: none;
   overflow-x: auto;
   white-space: pre;
-  border-radius: 14px;
+  border-radius: 16px;
 }
 
 .runtimeIntro {
@@ -255,7 +255,7 @@
 .runtimeFile {
   min-width: 0;
   border: 1px solid var(--psl-hairline);
-  border-radius: 28px 28px 0 0;
+  border-radius: 16px 16px 0 0;
   overflow: hidden;
 }
 
@@ -288,7 +288,7 @@
   padding: 12px;
   border: 1px solid var(--psl-ink);
   border-top: none;
-  border-radius: 0 0 28px 28px;
+  border-radius: 0 0 16px 16px;
   background: var(--psl-ink);
   color: var(--psl-on-ink);
   font-family: var(--font-mono);
@@ -376,7 +376,7 @@
   font-variant-ligatures: none;
   overflow-x: auto;
   white-space: pre;
-  border-radius: 14px;
+  border-radius: 16px;
 }
 
 .optionBody {
@@ -462,11 +462,11 @@
   }
 
   .runtimeFile {
-    border-radius: 22px 22px 0 0;
+    border-radius: 14px 14px 0 0;
   }
 
   .runtimeShell {
-    border-radius: 0 0 22px 22px;
+    border-radius: 0 0 14px 14px;
   }
 
   .related {
@@ -495,3 +495,14 @@
 /* Colour beyond the button: section headings carry the accent, and selected text is marked in the tint. */
 .label { color: var(--psl-accent); }
 .page ::selection { background: var(--psl-tint); }
+
+/* The radius every code block on these pages takes: 16px, and 14px on a
+   narrow screen. */
+@media (max-width: 600px) {
+  .runtimeCommand {
+    border-radius: 14px;
+  }
+  .command {
+    border-radius: 14px;
+  }
+}

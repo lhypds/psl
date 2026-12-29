@@ -6,7 +6,7 @@
 
 .file {
   border: 1px solid var(--psl-hairline);
-  border-radius: 28px 28px 0 0;
+  border-radius: 16px 16px 0 0;
   overflow: hidden;
   background: var(--psl-ground);
 }
@@ -63,7 +63,7 @@
 .shell {
   border: 1px solid var(--psl-ink);
   border-top: none;
-  border-radius: 0 0 28px 28px;
+  border-radius: 0 0 16px 16px;
   background: var(--psl-ink);
   color: var(--psl-ground);
   padding: 12px;
@@ -136,11 +136,11 @@
 
 @media (max-width: 600px) {
   .file {
-    border-radius: 22px 22px 0 0;
+    border-radius: 14px 14px 0 0;
   }
 
   .shell {
-    border-radius: 0 0 22px 22px;
+    border-radius: 0 0 14px 14px;
   }
 }
 
