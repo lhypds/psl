@@ -32,6 +32,7 @@ const Psl = () => {
         <a className={styles.home} href="/apps">apps</a>
         <span className={styles.crumb}>/</span>
         <span className={styles.crumb}>psl</span>
+        <a className={styles.docs} href="/psl/docs">{t.docs}</a>
         <LanguageSwitcher language={language} languages={languages} onChange={setLanguage} />
       </nav>
 

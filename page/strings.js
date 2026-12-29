@@ -14,6 +14,7 @@ const STRINGS = {
     ledeAfter: " compiler fills the slot with code the model writes, in place, in the file you already have.",
     installCta: "Install psl",
     source: "Source on GitHub",
+    docs: "Documentation",
     tryARun: "Try a run",
     compiler: {
       run: "run",
@@ -140,6 +141,7 @@ const STRINGS = {
     ledeAfter: " 编译器会用模型写出的代码填上这个槽 —— 就地填，填在你本来那个文件里。",
     installCta: "安装 psl",
     source: "在 GitHub 查看源码",
+    docs: "文档",
     tryARun: "跑一次看看",
     compiler: {
       run: "运行",
@@ -266,6 +268,7 @@ const STRINGS = {
     ledeAfter: " コンパイラがそのスロットを、モデルの書いたコードでその場で埋めます。いま手元にあるファイルの中で。",
     installCta: "psl をインストール",
     source: "GitHub のソース",
+    docs: "ドキュメント",
     tryARun: "一度動かしてみる",
     compiler: {
       run: "実行",
@@ -392,6 +395,7 @@ const STRINGS = {
     ledeAfter: " remplit ce slot avec du code écrit par le modèle, sur place, dans le fichier que vous avez déjà.",
     installCta: "Installer psl",
     source: "Code source sur GitHub",
+    docs: "Documentation",
     tryARun: "Lancer un essai",
     compiler: {
       run: "lancer",
@@ -518,6 +522,7 @@ const STRINGS = {
     ledeAfter: " rellena el slot con código que escribe el modelo, en su sitio, en el archivo que ya tienes.",
     installCta: "Instalar psl",
     source: "Código fuente en GitHub",
+    docs: "Documentación",
     tryARun: "Prueba una ejecución",
     compiler: {
       run: "ejecutar",
@@ -644,6 +649,7 @@ const STRINGS = {
     ledeAfter: "-Compiler füllt den Slot mit Code, den das Modell schreibt — an Ort und Stelle, in der Datei, die du schon hast.",
     installCta: "psl installieren",
     source: "Quellcode auf GitHub",
+    docs: "Dokumentation",
     tryARun: "Einen Lauf ausprobieren",
     compiler: {
       run: "ausführen",

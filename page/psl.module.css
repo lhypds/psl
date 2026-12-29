@@ -56,6 +56,24 @@
   color: var(--psl-muted);
 }
 
+/* The docs link sits at the right, just before the language switcher, which
+   gives up its own push to the right so the two stay together. */
+.docs {
+  margin-left: auto;
+  color: var(--psl-ink);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--psl-accent);
+}
+
+.docs:hover {
+  background: var(--psl-wash);
+}
+
+.topbar > .docs + * {
+  margin-left: 12px;
+}
+
 /* Hero */
 .hero {
   padding: 64px 0 50px 0;
