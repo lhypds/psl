@@ -32,7 +32,6 @@ const Psl = () => {
         <a className={styles.home} href="/apps">apps</a>
         <span className={styles.crumb}>/</span>
         <span className={styles.crumb}>psl</span>
-        <a className={styles.docs} href="/psl/docs">{t.docs}</a>
         <LanguageSwitcher language={language} languages={languages} onChange={setLanguage} />
       </nav>
 
@@ -51,6 +50,7 @@ const Psl = () => {
         <div className={styles.actions}>
           <a className={styles.primary} href="#install">{t.installCta}</a>
           <a className={styles.secondary} href={github} target="_blank" rel="noopener">{t.source}</a>
+          <a className={styles.secondary} href="/psl/docs">{t.docs}</a>
         </div>
       </header>
 
